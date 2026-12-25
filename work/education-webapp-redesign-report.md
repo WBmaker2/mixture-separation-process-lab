@@ -47,7 +47,7 @@
 - 공개 결과: [혼합물 분리 공정 설계소](https://wbmaker2.github.io/mixture-separation-process-lab/), HTTP 200 및 HTML 참조 JS/CSS/favicon HTTP 200 확인
 - HVC 등록: 실행하지 않음. 관리자 확인은 [HVC 관리자](https://hongs-vibe-coding-lab.vercel.app/admin)에서 별도로 진행합니다.
 
-이번 점검에서 `education-webapp-redesign`(`/Users/kimhongnyeon/.codex/skills/education-webapp-redesign/SKILL.md`), `impeccable`(`/Users/kimhongnyeon/.codex/skills/impeccable/SKILL.md`), `ui-ux-pro-max`(`/Users/kimhongnyeon/.agents/skills/ui-ux-pro-max/SKILL.md`), `redesign-existing-projects`(`/Users/kimhongnyeon/.codex/skills/redesign-existing-projects/SKILL.md`), `imagegen`(`/Users/kimhongnyeon/.codex/skills/imagegen/SKILL.md`)의 지침을 읽었습니다. `ui-ux-pro-max` 검색과 `impeccable` detector를 실행했으며, `imagegen`은 안전 자산 감사에서 생성 후보가 없어 호출하지 않았습니다.
+이번 점검에서 `education-webapp-redesign`(`~/.codex/skills/education-webapp-redesign/SKILL.md`), `impeccable`(`~/.codex/skills/impeccable/SKILL.md`), `ui-ux-pro-max`(`~/.agents/skills/ui-ux-pro-max/SKILL.md`), `redesign-existing-projects`(`~/.codex/skills/redesign-existing-projects/SKILL.md`), `imagegen`(`~/.codex/skills/imagegen/SKILL.md`)의 지침을 읽었습니다. `ui-ux-pro-max` 검색과 `impeccable` detector를 실행했으며, `imagegen`은 안전 자산 감사에서 생성 후보가 없어 호출하지 않았습니다.
 
 ## Remaining risk
 

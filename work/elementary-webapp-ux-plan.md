@@ -137,11 +137,11 @@ git diff --check
 Browser wrapper evidence:
 
 ```text
-NPM_CONFIG_CACHE=/private/tmp/mixture-npm-cache /Users/kimhongnyeon/.codex/skills/playwright/scripts/playwright_cli.sh open http://127.0.0.1:4180/ --headed
+NPM_CONFIG_CACHE=/private/tmp/mixture-npm-cache ~/.codex/skills/playwright/scripts/playwright_cli.sh open http://127.0.0.1:4180/ --headed
 # local Vite page title: 혼합물 분리 공정 설계소
-NPM_CONFIG_CACHE=/private/tmp/mixture-npm-cache /Users/kimhongnyeon/.codex/skills/playwright/scripts/playwright_cli.sh resize 375 812
+NPM_CONFIG_CACHE=/private/tmp/mixture-npm-cache ~/.codex/skills/playwright/scripts/playwright_cli.sh resize 375 812
 # documentElement.scrollWidth <= 375; quality CTA is reachable after target claims
-NPM_CONFIG_CACHE=/private/tmp/mixture-npm-cache /Users/kimhongnyeon/.codex/skills/playwright/scripts/playwright_cli.sh resize 320 800
+NPM_CONFIG_CACHE=/private/tmp/mixture-npm-cache ~/.codex/skills/playwright/scripts/playwright_cli.sh resize 320 800
 # no horizontal overflow; helper and controls remain readable
 ```
 

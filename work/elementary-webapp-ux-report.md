@@ -35,7 +35,7 @@ No file under `src/domain/**`, `src/simulation/**` (rule/model files), or `src/s
 4. Accessibility suite passed: **1 file / 3 axe tests**.
 5. Production build passed: `tsc -b` and Vite generated `dist/` successfully.
 6. `git diff --check` passed with no whitespace errors.
-7. The standard `npm run test:e2e -- --workers=1` could not launch because `/Users/kimhongnyeon/Library/Caches/ms-playwright/chromium_headless_shell-1234/chrome-headless-shell-mac-arm64/chrome-headless-shell` is not installed. This is a local runner prerequisite failure before test execution, not an application assertion failure.
+7. The standard `npm run test:e2e -- --workers=1` could not launch because `~/Library/Caches/ms-playwright/chromium_headless_shell-1234/chrome-headless-shell-mac-arm64/chrome-headless-shell` is not installed. This is a local runner prerequisite failure before test execution, not an application assertion failure.
 8. Equivalent system-Chrome run passed **19/19** using `/private/tmp/mixture-playwright.chrome.config.mjs` with one worker, covering learner flow, mobile keyboard, privacy/safety, visual contracts, reduced motion, and the new regression.
 
 ## Browser evidence
