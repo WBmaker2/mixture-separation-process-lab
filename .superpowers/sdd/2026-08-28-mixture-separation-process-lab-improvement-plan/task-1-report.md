@@ -21,9 +21,11 @@
 
 ## 커밋
 
-SHA: `e312a9d536306badb561a1a754efa1ec64d6c498`
+SHA: `a09f59f6a15b9965019126d2e291b117e383e1f2`
 
-메시지: `fix: evaluate predictions for the selected material`
+메시지: `fix: focus quality feedback on the affected target`
+
+초기 Task 1 구현 커밋: `5a80b980e8171cadaf627e613ded5b120ab18d36` (`fix: evaluate predictions for the selected material`)
 
 ## 남은 우려
 
